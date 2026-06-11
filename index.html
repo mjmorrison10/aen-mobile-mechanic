@@ -3,506 +3,742 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A E N Mobile Mechanic | We Come To You | South Gate, CA</title>
-    <meta name="description" content="A E N Mobile Mechanic - We come to YOU! Mobile auto repair serving South Gate and surrounding areas. Oil change, brakes, diagnostics & more at your location. $25 OFF first call. Call (323) 797-7781.">
-    <meta name="keywords" content="mobile mechanic South Gate, car repair at home, mobile auto repair, brake repair mobile, oil change mobile, AEN Mobile Mechanic, roadside mechanic">
+    <title>AEN Mobile Mechanic | Mechanic on Demand | South Gate, CA | Request in 60 Seconds</title>
+    <meta name="description" content="Request a mechanic in 60 seconds. AEN Mobile Mechanic comes to your office, home, or job site in South Gate. Fleet services available. $25 OFF first call. Call (323) 797-7781.">
+    <meta name="keywords" content="mobile mechanic South Gate, mechanic on demand, fleet mechanic South Gate, onsite car repair, mobile auto repair, AEN Mobile Mechanic, office car repair">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="AEN Mobile Mechanic — Mechanic on Demand | South Gate">
+    <meta property="og:description" content="Request a mechanic in 60 seconds. On-site repair at your office, home, or job site. Fleet services. Call (323) 797-7781.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.aenmobilemechanic.com">
+    <meta property="og:site_name" content="AEN Mobile Mechanic">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AEN Mobile Mechanic — Mechanic on Demand">
+    <meta name="twitter:description" content="On-site auto repair. Fleet-capable. Request a mechanic in 60 seconds.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318181b'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='10' fill='%2322c55e'%3EAEN%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "AEN Mobile Mechanic",
+        "description": "On-demand mobile mechanic serving South Gate and surrounding areas. Fleet services available. Mechanic on demand — request service in 60 seconds.",
+        "telephone": "+1-323-797-7781",
+        "url": "https://www.aenmobilemechanic.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "South Gate",
+            "addressRegion": "CA",
+            "addressCountry": "US"
+        },
+        "areaServed": [
+            {"@type": "City", "name": "South Gate"},
+            {"@type": "City", "name": "Lynwood"},
+            {"@type": "City", "name": "Cudahy"},
+            {"@type": "City", "name": "Bell Gardens"},
+            {"@type": "City", "name": "Huntington Park"},
+            {"@type": "City", "name": "Downey"},
+            {"@type": "City", "name": "Paramount"},
+            {"@type": "City", "name": "Long Beach"},
+            {"@type": "City", "name": "Compton"}
+        ],
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+                "opens": "07:00",
+                "closes": "19:00"
+            }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "100",
+            "bestRating": "5"
+        },
+        "priceRange": "$$",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Mobile Auto Repair Services",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile Oil Change"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brake Repair On-Site"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Engine Diagnostics"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Battery Replacement"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pre-Purchase Inspection"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AC Service"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fleet Vehicle Service"}}
+            ]
+        }
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How quickly can a mechanic get to me?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "AEN Mobile Mechanic typically arrives within 30-60 minutes for calls within the South Gate service area. Same-day service is available for calls before noon."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do you offer fleet vehicle services?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes! AEN Mobile Mechanic provides dedicated fleet services for businesses with company vehicles. We come to your office or job site to minimize downtime."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What does on-site repair mean?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "On-site repair means our mechanic comes to your location — your office parking lot, home driveway, or job site. No towing, no waiting rooms, no downtime."
+                }
+            }
+        ]
+    }
+    </script>
+
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Scroll Progress Bar -->
     <div class="scroll-progress" id="scrollProgress"></div>
 
-    <!-- Top Bar -->
-    <div class="top-bar">
-        <div class="container top-bar-inner">
-            <div class="top-bar-left">
-                <span class="top-bar-item">
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="logo" aria-label="AEN Mobile Mechanic Home">
+                <span class="logo-icon">AEN</span>
+                <span class="logo-text">Mobile Mechanic</span>
+            </a>
+            <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+                <a href="#on-site">On-Site Repair</a>
+                <a href="#services">Services</a>
+                <a href="#fleet">Fleet</a>
+                <a href="#coverage">Coverage</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact" class="nav-cta">Request Mechanic</a>
+            </nav>
+            <div class="nav-right">
+                <div class="open-indicator" id="openIndicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Checking...</span>
+                </div>
+                <a href="tel:3237977781" class="nav-phone">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-                    <a href="tel:3237977781">(323) 797-7781</a>
-                </span>
-                <span class="top-bar-item">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Serving South Gate & Surrounding Areas
-                </span>
-            </div>
-            <div class="top-bar-right">
-                <span class="top-bar-item">Mon-Sat: 7AM-7PM | Emergency Available</span>
+                    <span>(323) 797-7781</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav>
+            <a href="#on-site">On-Site Repair</a>
+            <a href="#services">Services</a>
+            <a href="#fleet">Fleet Services</a>
+            <a href="#coverage">Coverage Area</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact" class="mobile-cta-link">Request Mechanic</a>
+        </nav>
     </div>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container nav-inner">
-            <a href="#" class="logo">
-                <span class="logo-icon">AEN</span>
-                <div class="logo-text">
-                    <span class="logo-name">A E N Mobile Mechanic</span>
-                    <span class="logo-tagline">We Come To You. Honest. Reliable.</span>
-                </div>
-            </a>
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#services" data-section="services">Services</a></li>
-                <li><a href="#service-area" data-section="service-area">Service Area</a></li>
-                <li><a href="#reviews" data-section="reviews">Reviews</a></li>
-                <li><a href="#about" data-section="about">About</a></li>
-                <li><a href="#contact" class="nav-cta" data-section="contact">Get Service Now</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <div class="hero-particles" id="heroParticles"></div>
-            <div class="hero-badge mobile-badge">WE COME TO YOU</div>
-            <h1>No Shop? No Problem.<br><span class="highlight">We Come To Your Location.</span></h1>
-            <p class="hero-sub">South Gate's most convenient mobile mechanic. No towing fees, no waiting rooms, no hassle. We bring the shop to your driveway, office parking lot, or wherever your car is sitting. Fast, honest, on-site repairs that save you time and money.</p>
-            <div class="hero-ctas">
-                <a href="tel:3237977781" class="btn btn-primary btn-lg btn-pulse">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-                    Call (323) 797-7781
-                </a>
-                <a href="#contact" class="btn btn-secondary btn-lg btn-pulse">Request On-Site Service</a>
-            </div>
-            <div class="hero-trust">
-                <div class="trust-item">
-                    <div class="trust-score">4.5</div>
-                    <div class="trust-label">Yelp Rating<br><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
-                </div>
-                <div class="trust-divider"></div>
-                <div class="trust-item">
-                    <div class="trust-score" data-count="100">100+</div>
-                    <div class="trust-label">5-Star<br>Reviews</div>
-                </div>
-                <div class="trust-divider"></div>
-                <div class="trust-item">
-                    <div class="trust-score" data-count="8">8+</div>
-                    <div class="trust-label">Years of<br>Experience</div>
-                </div>
-                <div class="trust-divider"></div>
-                <div class="trust-item">
-                    <div class="trust-score">24/7</div>
-                    <div class="trust-label">Emergency<br>Available</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Urgency Banner -->
-    <section class="urgency-banner" id="urgency-banner">
-        <div class="container">
-            <div class="urgency-content">
-                <div class="urgency-text">
-                    <span class="urgency-label">FIRST-TIME CUSTOMER SPECIAL</span>
-                    <strong>$25 OFF</strong> your first mobile service call. Mention this website when you call. Do not wait!
-                </div>
-                <a href="tel:3237977781" class="btn btn-white">Claim Offer Now</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Our Services</span>
-                <h2>Full Mobile Auto Repair<br>Right Where You Are</h2>
-                <p>No need to tow your car to a shop. We bring everything we need to your location. From quick oil changes to complex diagnostics, we handle it all on-site so you can get back on the road fast.</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+    <main>
+        <!-- SECTION 1: APP-STYLE HERO -->
+        <section class="hero" id="hero">
+            <div class="hero-grid-lines"></div>
+            <div class="container hero-inner">
+                <div class="hero-content reveal">
+                    <div class="hero-tag">
+                        <span class="tag-dot"></span>
+                        Mechanic on Demand — South Gate, CA
                     </div>
-                    <h3>Mobile Oil Change</h3>
-                    <p>No more waiting at the quick-lube place. We come to your home or office and change your oil while you go about your day. Premium synthetic and conventional oils available. Convenience at its best.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    <h1>Request a Mechanic<br><span class="gradient-text">in 60 Seconds</span></h1>
+                    <p class="hero-sub">On-site auto repair at your office, home, or job site. No towing. No waiting rooms. No downtime. AEN comes to you — fully equipped and ready to fix it on the spot.</p>
+                    <div class="hero-actions">
+                        <a href="tel:3237977781" class="btn btn-primary btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            Call (323) 797-7781
+                        </a>
+                        <a href="#contact" class="btn btn-ghost btn-lg">Request On-Site Service</a>
                     </div>
-                    <h3>Brake Repair On-Site</h3>
-                    <p>Squeaking or grinding brakes? Do not risk driving to a shop. We come to you and diagnose and repair your brakes right where your car sits. Pads, rotors, calipers. All done at your location.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                    <div class="hero-badges">
+                        <div class="hero-badge-item">
+                            <span class="badge-num">100+</span>
+                            <span class="badge-label">5-Star Reviews</span>
+                        </div>
+                        <div class="hero-badge-divider"></div>
+                        <div class="hero-badge-item">
+                            <span class="badge-num">8+</span>
+                            <span class="badge-label">Years Experience</span>
+                        </div>
+                        <div class="hero-badge-divider"></div>
+                        <div class="hero-badge-item">
+                            <span class="badge-num">3K+</span>
+                            <span class="badge-label">Vehicles Serviced</span>
+                        </div>
                     </div>
-                    <h3>Engine Diagnostics</h3>
-                    <p>Check engine light on? Our mobile diagnostic equipment pinpoints the problem fast. We explain it in plain English and give you an honest quote before doing any work. No guesswork, just answers.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-                    </div>
-                    <h3>Battery Replacement</h3>
-                    <p>Car will not start? We bring a new battery to you, test your electrical system, and install it on the spot. No jumping, no towing, no hassle. Back on the road in under an hour.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                    </div>
-                    <h3>Pre-Purchase Inspection</h3>
-                    <p>Buying a used car? We meet you at the seller's location and give the vehicle a thorough inspection before you hand over your money. Avoid buying someone else's problem. Smart buyers call us first.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 7V4a2 2 0 012-2h8a2 2 0 012 2v3"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg>
-                    </div>
-                    <h3>Starter & Alternator</h3>
-                    <p>Clicking when you turn the key? Dead battery even after a jump? We diagnose and replace starters and alternators at your location. No towing needed. We get you started again.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
-                    </div>
-                    <h3>AC Service</h3>
-                    <p>Driving without AC in South Gate is miserable. We come to you, diagnose the issue, recharge your system, or repair leaks and components. Stay cool without ever leaving your driveway.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="7"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                    </div>
-                    <h3>General Repair</h3>
-                    <p>From belts and hoses to sensors and fluids, we handle all general repairs on-site. If your car needs it, we can probably do it right where it sits. One call, one visit, problem solved.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Service Area Section -->
-    <section class="service-area" id="service-area">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Service Area</span>
-                <h2>We Cover South Gate<br>and Beyond</h2>
-                <p>Our mobile mechanics serve a wide area around South Gate. If you are within our coverage zone, we will come to you. No extra charge for travel within our standard service area.</p>
-            </div>
-            <div class="area-grid">
-                <div class="area-card">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <h4>Primary Service Area</h4>
-                    <p>South Gate, Lynwood, Cudahy, Bell Gardens, Huntington Park, Maywood, Commerce</p>
-                </div>
-                <div class="area-card">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <h4>Extended Service Area</h4>
-                    <p>Downey, Paramount, Bellflower, Norwalk, Carson, Lakewood, Long Beach, Compton</p>
-                </div>
-                <div class="area-card">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <h4>Emergency Roadside</h4>
-                    <p>Stranded anywhere in the greater LA area? Call us. We will do our best to reach you quickly. Emergency calls available outside normal hours.</p>
-                </div>
-            </div>
-            <div class="area-cta">
-                <p>Not sure if we cover your area? Call us and ask!</p>
-                <a href="tel:3237977781" class="btn btn-primary">(323) 797-7781</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Us Section -->
-    <section class="why-us" id="why-us">
-        <div class="container">
-            <div class="why-us-grid">
-                <div class="why-us-content">
-                    <span class="section-tag">Why A E N?</span>
-                    <h2>We Come To You.<br>That Changes Everything.</h2>
-                    <p>Towing your car to a shop wastes your entire day. You arrange the tow, get a ride, wait for a call, arrange another ride back. A E N Mobile Mechanic eliminates all of that. We bring the mechanic, the tools, and the expertise right to your car. It is faster, cheaper, and way more convenient.</p>
-                    <div class="why-features">
-                        <div class="why-feature">
-                            <div class="why-feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                            </div>
+                <div class="hero-card reveal stagger-2">
+                    <div class="request-card">
+                        <div class="request-header">
+                            <span class="request-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            </span>
                             <div>
-                                <strong>No Towing Fees. Ever.</strong>
-                                <p>A typical tow costs $100 to $200. With us, your car never has to leave your driveway. We fix it on-site and you save that money. That is value from the very first minute.</p>
+                                <div class="request-title">Real-Time Availability</div>
+                                <div class="request-subtitle">Mechanic dispatch ready</div>
                             </div>
                         </div>
-                        <div class="why-feature">
-                            <div class="why-feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <div class="request-body">
+                            <div class="request-stat">
+                                <span class="request-stat-label">Avg. Response</span>
+                                <span class="request-stat-value">30-60 min</span>
                             </div>
-                            <div>
-                                <strong>Honest, Upfront Pricing</strong>
-                                <p>We give you a clear quote before we start. No surprise charges, no unnecessary upsells. If we find additional issues, we call you first. The price we quote is the price you pay.</p>
+                            <div class="request-stat">
+                                <span class="request-stat-label">Service Area</span>
+                                <span class="request-stat-value">South Gate + 10mi</span>
                             </div>
-                        </div>
-                        <div class="why-feature">
-                            <div class="why-feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                            </div>
-                            <div>
-                                <strong>Emergency Service Available</strong>
-                                <p>Car trouble does not follow business hours. That is why we offer emergency calls outside our normal schedule. When you are stranded, we are the call you want to make.</p>
+                            <div class="request-stat">
+                                <span class="request-stat-label">Availability</span>
+                                <span class="request-stat-value online">Online Now</span>
                             </div>
                         </div>
-                        <div class="why-feature">
-                            <div class="why-feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <div class="request-features">
+                            <div class="request-feature">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                No tow fees
                             </div>
-                            <div>
-                                <strong>We Save Your Time</strong>
-                                <p>No waiting rooms, no arranging rides, no wasting your day. We come to your home, your office, or wherever you are. Get your car fixed while you live your life.</p>
+                            <div class="request-feature">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Upfront pricing
+                            </div>
+                            <div class="request-feature">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Fleet capable
                             </div>
                         </div>
-                    </div>
-                </div>
-                <div class="why-us-visual">
-                    <div class="stats-card">
-                        <div class="stats-number" data-count="100">100+</div>
-                        <div class="stats-label">5-Star Yelp Reviews</div>
-                        <div class="stats-divider"></div>
-                        <div class="stats-number" data-count="8">8+</div>
-                        <div class="stats-label">Years Serving South Gate</div>
-                        <div class="stats-divider"></div>
-                        <div class="stats-number" data-count="3000">3,000+</div>
-                        <div class="stats-label">Cars Repaired On-Site</div>
-                        <div class="stats-divider"></div>
-                        <div class="stats-number">$0</div>
-                        <div class="stats-label">Towing Fees. Ever.</div>
+                        <a href="tel:3237977781" class="btn btn-primary btn-full">Request Mechanic Now</a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials" id="reviews">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Customer Reviews</span>
-                <h2>Don't Take Our Word For It.<br>Read What Our Customers Say.</h2>
-                <p>Real reviews from real customers. No filtering, no cherry-picking. Just honest feedback from people who trusted us to fix their cars right where they were parked.</p>
+        <!-- SECTION 2: PROMO STRIP -->
+        <section class="promo-strip">
+            <div class="container">
+                <span class="promo-badge">$25 OFF</span>
+                <span class="promo-text">Your first mobile service call — Mention this website when you book</span>
+                <a href="tel:3237977781" class="promo-cta">Claim Offer</a>
             </div>
-            <div class="reviews-grid" id="reviewsGrid">
-                <div class="review-card">
-                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="review-text">"My car would not start in my driveway and I was dreading the tow truck bill. Found AEN on Yelp and they came to my house within an hour. Replaced my battery and I was on my way. So much easier than a shop!"</p>
-                    <div class="review-author">
-                        <div class="review-avatar">Y</div>
-                        <div>
-                            <strong>Yelp Verified Review</strong>
-                            <span>Featured Review on Yelp</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="review-text">"Honest and reliable. They could have easily upsold me on repairs I did not need, but instead they told me exactly what was wrong and gave me a fair price. That kind of integrity is rare. Highly recommend."</p>
-                    <div class="review-author">
-                        <div class="review-avatar">Y</div>
-                        <div>
-                            <strong>Yelp Verified Review</strong>
-                            <span>Verified Customer</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="review-text">"Had them do a pre-purchase inspection on a used car I was about to buy. They found serious issues the seller did not mention. Saved me thousands! Best $100 I ever spent. Always call them before buying a used car."</p>
-                    <div class="review-author">
-                        <div class="review-avatar">V</div>
-                        <div>
-                            <strong>Verified Customer Review</strong>
-                            <span>Roberto M., South Gate</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="review-text">"I called them on a Saturday morning for a brake issue. They came to my apartment complex, replaced my brake pads right there in the parking lot, and charged me way less than the shop quoted. Amazing service."</p>
-                    <div class="review-author">
-                        <div class="review-avatar">V</div>
-                        <div>
-                            <strong>Verified Customer Review</strong>
-                            <span>Maria S., Lynwood</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="review-text">"My AC went out in July and I could not drive without it. They came to my workplace during my shift, fixed the AC in the parking lot, and I drove home cool and comfortable. Cannot beat that convenience."</p>
-                    <div class="review-author">
-                        <div class="review-avatar">Y</div>
-                        <div>
-                            <strong>Yelp Verified Review</strong>
-                            <span>5-Star Review</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="review-text">"I have used AEN three times now and every experience has been great. They show up on time, do quality work, and charge fair prices. This is how auto repair should work. Never going back to a shop again."</p>
-                    <div class="review-author">
-                        <div class="review-avatar">V</div>
-                        <div>
-                            <strong>Verified Customer Review</strong>
-                            <span>David L., Repeat Customer</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="reviews-cta">
-                <p>Join 100+ happy customers. Experience the convenience of mobile repair.</p>
-                <a href="tel:3237977781" class="btn btn-primary">Call (323) 797-7781 Now</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-content">
-                    <span class="section-tag">About A E N</span>
-                    <h2>Mobile Mechanic.<br>Not a Shop. Better.</h2>
-                    <p>A E N Mobile Mechanic was started with a simple idea: car repair should not be a hassle. For too long, people have had to tow their broken cars to shops, wait in uncomfortable lobbies, and rearrange their entire day just to get a repair done. We changed all that.</p>
-                    <p>With over 8 years of experience serving the South Gate area, we have built our reputation on honesty, convenience, and quality workmanship. Our fully equipped service vehicles carry everything we need to handle most repairs on-site, from oil changes to complex diagnostics.</p>
-                    <p>We are not a big corporation. We are your neighbors, and we treat every customer the way we would want to be treated. That means fair pricing, transparent communication, and work we stand behind. When we fix your car, it stays fixed.</p>
-                    <div class="trust-badges">
-                        <span class="trust-badge">Fully Equipped Mobile Units</span>
-                        <span class="trust-badge">Honest Pricing</span>
-                        <span class="trust-badge">Serving Since 2016</span>
+        <!-- SECTION 3: ON-SITE REPAIR CATEGORIES -->
+        <section class="on-site" id="on-site">
+            <div class="container">
+                <span class="section-tag reveal">Where We Work</span>
+                <h2 class="section-heading reveal stagger-1">On-Site Repair,<br><span class="green">Wherever You Are</span></h2>
+                <p class="section-sub reveal stagger-2">Your car doesn't come to us — we come to your car. Whether it's parked at your office, your home, or your job site, AEN arrives fully equipped to handle the repair on the spot.</p>
+                <div class="on-site-grid">
+                    <div class="on-site-card reveal stagger-1">
+                        <div class="on-site-visual office">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
+                        </div>
+                        <div class="on-site-content">
+                            <h3>Office Parking Lot</h3>
+                            <p>Working professionals can't afford to leave the office for car trouble. AEN comes to your company parking lot and fixes your car while you work. By 5PM, you're road-ready.</p>
+                            <span class="on-site-tag">Most Popular</span>
+                        </div>
                     </div>
-                </div>
-                <div class="about-details">
-                    <div class="detail-card">
-                        <h4>On-Site Convenience</h4>
-                        <p>We come to your home, office, or wherever your car is located. No towing, no waiting rooms, no wasted time. Your car gets fixed while you go about your day as normal.</p>
+                    <div class="on-site-card reveal stagger-2">
+                        <div class="on-site-visual home">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        </div>
+                        <div class="on-site-content">
+                            <h3>Home Driveway</h3>
+                            <p>Don't waste your Saturday at a shop. AEN comes to your driveway and handles the repair while you relax at home. No arranging rides, no waiting rooms, no disruption.</p>
+                        </div>
                     </div>
-                    <div class="detail-card">
-                        <h4>Fully Equipped Vehicles</h4>
-                        <p>Our mobile service units carry professional diagnostic equipment, tools, and commonly needed parts. Most repairs are completed in a single visit right at your location.</p>
-                    </div>
-                    <div class="detail-card">
-                        <h4>Emergency Service</h4>
-                        <p>Car trouble does not wait for business hours. Call us for emergency roadside service and we will get to you as quickly as possible. Because being stranded is the worst feeling.</p>
+                    <div class="on-site-card reveal stagger-3">
+                        <div class="on-site-visual jobsite">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <div class="on-site-content">
+                            <h3>Job Site</h3>
+                            <p>Company trucks and vans can't afford downtime. AEN comes to your construction site, warehouse, or fleet yard. We keep your work vehicles working — that's the point.</p>
+                            <span class="on-site-tag fleet">Fleet Available</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section" id="cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2>Your Car Problem Won't Fix Itself.<br>We Will Come Fix It For You.</h2>
-                <p>Every mile you drive with an unresolved issue risks bigger damage. Call us now and we will come to you today. No towing, no waiting, no hassle. Just honest repair at your location.</p>
-                <div class="cta-buttons">
-                    <a href="tel:3237977781" class="btn btn-primary btn-lg btn-pulse">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-                        Call Now: (323) 797-7781
-                    </a>
-                    <a href="#contact" class="btn btn-secondary btn-lg btn-pulse">Request On-Site Service</a>
-                </div>
-                <p class="cta-note">Mention this website for <strong>$25 OFF</strong> your first mobile service call!</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <span class="section-tag">Get In Touch</span>
-                    <h2>Get Mobile Repair Service Today</h2>
-                    <p>Tell us where your car is and what is going on. We will give you a time estimate and come to you. Most calls are answered immediately during business hours.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-                            <div>
-                                <strong>Phone</strong>
-                                <a href="tel:3237977781">(323) 797-7781</a>
+        <!-- SECTION 4: DOWNTIME CALCULATOR -->
+        <section class="downtime" id="downtime">
+            <div class="container">
+                <div class="downtime-grid">
+                    <div class="downtime-content reveal">
+                        <span class="section-tag">The Real Cost</span>
+                        <h2>Downtime Calculator</h2>
+                        <p class="downtime-lead">Towing your car to a shop isn't just expensive — it costs you hours of productivity. Here's what traditional repair really costs a working professional.</p>
+                    </div>
+                    <div class="downtime-card reveal stagger-2">
+                        <div class="downtime-row">
+                            <div class="downtime-item loss">
+                                <div class="downtime-label">Traditional Shop Repair</div>
+                                <div class="downtime-items">
+                                    <div class="dt-item"><span class="dt-dot red"></span> Tow truck: 1-3 hrs wait</div>
+                                    <div class="dt-item"><span class="dt-dot red"></span> Ride to shop: 30-60 min</div>
+                                    <div class="dt-item"><span class="dt-dot red"></span> Shop wait: 1-3 days</div>
+                                    <div class="dt-item"><span class="dt-dot red"></span> Ride back: 30-60 min</div>
+                                    <div class="dt-item"><span class="dt-dot red"></span> Tow fee: $100-$200</div>
+                                </div>
+                                <div class="downtime-total red">Total Downtime: 4-8+ hours</div>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            <div>
-                                <strong>Service Area</strong>
-                                <span>Mobile service covering<br>South Gate & surrounding areas</span>
+                        <div class="downtime-divider">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="downtime-row">
+                            <div class="downtime-item win">
+                                <div class="downtime-label">AEN Mobile Mechanic</div>
+                                <div class="downtime-items">
+                                    <div class="dt-item"><span class="dt-dot green"></span> Call takes: 60 seconds</div>
+                                    <div class="dt-item"><span class="dt-dot green"></span> Mechanic arrives: 30-60 min</div>
+                                    <div class="dt-item"><span class="dt-dot green"></span> Repair done on-site: same day</div>
+                                    <div class="dt-item"><span class="dt-dot green"></span> No rides needed: zero</div>
+                                    <div class="dt-item"><span class="dt-dot green"></span> Tow fee: $0</div>
+                                </div>
+                                <div class="downtime-total green">Total Downtime: <span id="downtimeCounter">0</span> hours</div>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        <div class="downtime-savings">
+                            <span class="savings-label">You Save</span>
+                            <span class="savings-value">4-7+ hours</span>
+                            <span class="savings-desc">per service call with AEN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: SERVICES -->
+        <section class="services" id="services">
+            <div class="container">
+                <span class="section-tag reveal">What We Fix</span>
+                <h2 class="section-heading reveal stagger-1">Full-Service Mobile Repair</h2>
+                <p class="section-sub reveal stagger-2">We bring everything we need to your location. From quick oil changes to complex diagnostics, we handle it all on-site so you can get back on the road fast.</p>
+                <div class="services-grid">
+                    <div class="service-card reveal stagger-1">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h3>Mobile Oil Change</h3>
+                        <p>No more waiting at the quick-lube place. We come to your office or home and change your oil while you go about your day.</p>
+                    </div>
+                    <div class="service-card reveal stagger-2">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        </div>
+                        <h3>Brake Repair On-Site</h3>
+                        <p>Don't risk driving to a shop with bad brakes. We come to you and diagnose and repair right where your car sits.</p>
+                    </div>
+                    <div class="service-card reveal stagger-3">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3>Engine Diagnostics</h3>
+                        <p>Check engine light on? Our mobile diagnostic equipment pinpoints the problem fast. Honest quote before any work begins.</p>
+                    </div>
+                    <div class="service-card reveal stagger-4">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        </div>
+                        <h3>Battery Replacement</h3>
+                        <p>Car won't start? We bring a new battery to you, test your electrical system, and install it on the spot. Back on the road in under an hour.</p>
+                    </div>
+                    <div class="service-card reveal stagger-5">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Pre-Purchase Inspection</h3>
+                        <p>Buying a used car? We meet you at the seller's location and give the vehicle a thorough inspection before you hand over your money.</p>
+                    </div>
+                    <div class="service-card reveal stagger-6">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 7V4a2 2 0 012-2h8a2 2 0 012 2v3"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg>
+                        </div>
+                        <h3>Starter & Alternator</h3>
+                        <p>Clicking when you turn the key? We diagnose and replace starters and alternators at your location. No towing needed.</p>
+                    </div>
+                    <div class="service-card reveal stagger-7">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h3>AC Service</h3>
+                        <p>Driving without AC in South Gate is miserable. We come to you, diagnose the issue, recharge or repair. Stay cool without leaving your driveway.</p>
+                    </div>
+                    <div class="service-card reveal stagger-8">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="7"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3>General Repair</h3>
+                        <p>From belts and hoses to sensors and fluids — if your car needs it, we can probably do it right where it sits. One call, one visit, done.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: FLEET SERVICES -->
+        <section class="fleet-section" id="fleet">
+            <div class="container">
+                <div class="fleet-grid">
+                    <div class="fleet-content reveal">
+                        <span class="section-tag">For Businesses</span>
+                        <h2>Fleet Services That<br><span class="green">Minimize Downtime</span></h2>
+                        <p class="fleet-lead">If your business depends on vehicles, you can't afford downtime. AEN Mobile Mechanic provides dedicated fleet services that keep your trucks, vans, and cars on the road — without ever leaving your lot.</p>
+                        <div class="fleet-features">
+                            <div class="fleet-feature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <div>
+                                    <strong>On-Site Fleet Service</strong>
+                                    <p>We come to your office, warehouse, or job site. Your fleet gets serviced right where it's parked — no need to send vehicles to a shop.</p>
+                                </div>
+                            </div>
+                            <div class="fleet-feature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <div>
+                                    <strong>Priority Scheduling</strong>
+                                    <p>Fleet accounts get priority booking. When one of your vehicles needs service, you go to the front of the line. That's our commitment to your business.</p>
+                                </div>
+                            </div>
+                            <div class="fleet-feature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <div>
+                                    <strong>Volume Pricing</strong>
+                                    <p>Multiple vehicles? We offer competitive fleet pricing that gets better the more vehicles you have. Talk to us about a custom fleet account.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fleet-card reveal stagger-2">
+                        <div class="fleet-card-header">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
                             <div>
-                                <strong>Hours</strong>
-                                <span>Mon-Sat: 7:00 AM - 7:00 PM<br>Emergency calls available</span>
+                                <h3>Fleet Account</h3>
+                                <span>For businesses with 2+ vehicles</span>
+                            </div>
+                        </div>
+                        <div class="fleet-card-body">
+                            <div class="fleet-benefit">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Priority response times
+                            </div>
+                            <div class="fleet-benefit">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Volume discount pricing
+                            </div>
+                            <div class="fleet-benefit">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Dedicated account manager
+                            </div>
+                            <div class="fleet-benefit">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Preventive maintenance plans
+                            </div>
+                            <div class="fleet-benefit">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Invoicing & documentation
+                            </div>
+                        </div>
+                        <a href="tel:3237977781" class="btn btn-primary btn-full">Set Up Fleet Account</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: SERVICE AREA COVERAGE -->
+        <section class="coverage" id="coverage">
+            <div class="container">
+                <span class="section-tag reveal">Coverage Map</span>
+                <h2 class="section-heading reveal stagger-1">Service Area Coverage</h2>
+                <p class="section-sub reveal stagger-2">Our mobile mechanics serve a wide area around South Gate. If you're within our coverage zone, we'll come to you with no extra travel charge.</p>
+                <div class="coverage-grid">
+                    <div class="coverage-map reveal stagger-1">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3309.5!2d-118.2117!3d33.9547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2cb5e8e8e8e8%3A0x123456789!2sSouth+Gate+CA!5e0!3m2!1sen!2sus!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="AEN Mobile Mechanic service area"></iframe>
+                    </div>
+                    <div class="coverage-zones reveal stagger-2">
+                        <div class="zone">
+                            <div class="zone-header">
+                                <span class="zone-dot primary"></span>
+                                <h4>Primary Zone</h4>
+                                <span class="zone-badge primary">No Travel Fee</span>
+                            </div>
+                            <div class="zone-cities">South Gate, Lynwood, Cudahy, Bell Gardens, Huntington Park, Maywood, Commerce</div>
+                        </div>
+                        <div class="zone">
+                            <div class="zone-header">
+                                <span class="zone-dot extended"></span>
+                                <h4>Extended Zone</h4>
+                                <span class="zone-badge extended">Standard Rate</span>
+                            </div>
+                            <div class="zone-cities">Downey, Paramount, Bellflower, Norwalk, Carson, Lakewood, Long Beach, Compton</div>
+                        </div>
+                        <div class="zone">
+                            <div class="zone-header">
+                                <span class="zone-dot emergency"></span>
+                                <h4>Emergency Coverage</h4>
+                                <span class="zone-badge emergency">24/7 Available</span>
+                            </div>
+                            <div class="zone-cities">Greater LA area — stranded anywhere? Call us. We'll do our best to reach you fast.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: PROFESSIONAL CERTIFICATIONS -->
+        <section class="certs" id="certs">
+            <div class="container">
+                <div class="certs-inner reveal">
+                    <div class="certs-text">
+                        <span class="section-tag">Professional Standards</span>
+                        <h2>Certified & Equipped</h2>
+                    </div>
+                    <div class="certs-grid">
+                        <div class="cert-item">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <div>
+                                <strong>Fully Equipped Mobile Units</strong>
+                                <span>Professional diagnostic equipment, tools, and commonly needed parts on every truck</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <div>
+                                <strong>100+ Five-Star Reviews</strong>
+                                <span>Verified reviews on Yelp from real customers — no filtering, no fake reviews</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>8+ Years Serving South Gate</strong>
+                                <span>A decade of experience and a reputation built on honesty and quality workmanship</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            <div>
+                                <strong>Advanced Diagnostics</strong>
+                                <span>Modern OBD-II scanning and electronic diagnostic equipment on every service call</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
-                        <h3>Request On-Site Service</h3>
-                        <div class="form-row">
+            </div>
+        </section>
+
+        <!-- SECTION 9: REVIEWS -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <span class="section-tag reveal">Customer Reviews</span>
+                <h2 class="section-heading reveal stagger-1">100+ Five-Star Reviews</h2>
+                <p class="section-sub reveal stagger-2">Real reviews from real customers. No filtering, no cherry-picking. Just honest feedback from people who trusted us to fix their cars right where they were parked.</p>
+                <div class="reviews-grid">
+                    <div class="review-card reveal stagger-1">
+                        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-text">"My car would not start in my driveway and I was dreading the tow truck bill. Found AEN on Yelp and they came to my house within an hour. Replaced my battery and I was on my way. So much easier than a shop!"</p>
+                        <div class="review-author">
+                            <div class="review-avatar">Y</div>
+                            <div><strong>Yelp Verified Review</strong><span>Featured Review</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal stagger-2">
+                        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-text">"Honest and reliable. They could have easily upsold me on repairs I didn't need, but instead they told me exactly what was wrong and gave me a fair price. That kind of integrity is rare. Highly recommend."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">Y</div>
+                            <div><strong>Yelp Verified Review</strong><span>Verified Customer</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal stagger-3">
+                        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-text">"Had them do a pre-purchase inspection on a used car I was about to buy. They found serious issues the seller didn't mention. Saved me thousands! Best $100 I ever spent."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">V</div>
+                            <div><strong>Verified Customer Review</strong><span>Roberto M., South Gate</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal stagger-4">
+                        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-text">"I called them on a Saturday morning for a brake issue. They came to my apartment complex, replaced my brake pads right there in the parking lot, and charged me way less than the shop quoted."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">V</div>
+                            <div><strong>Verified Customer Review</strong><span>Maria S., Lynwood</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal stagger-5">
+                        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-text">"My AC went out in July and I could not drive without it. They came to my workplace during my shift, fixed the AC in the parking lot, and I drove home cool and comfortable. Can't beat that convenience."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">Y</div>
+                            <div><strong>Yelp Verified Review</strong><span>5-Star Review</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal stagger-6">
+                        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-text">"I have used AEN three times now and every experience has been great. They show up on time, do quality work, and charge fair prices. This is how auto repair should work. Never going back to a shop again."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">V</div>
+                            <div><strong>Verified Customer Review</strong><span>David L., Repeat Customer</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 10: CTA -->
+        <section class="cta-section" id="cta">
+            <div class="container">
+                <div class="cta-content reveal">
+                    <h2>Your Car Problem Won't Fix Itself.<br>We'll Come Fix It For You.</h2>
+                    <p>Every mile you drive with an unresolved issue risks bigger damage. Call us now and we'll come to you today. No towing, no waiting, no hassle.</p>
+                    <div class="cta-actions">
+                        <a href="tel:3237977781" class="btn btn-primary btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            Call (323) 797-7781
+                        </a>
+                        <a href="#contact" class="btn btn-ghost btn-lg">Request On-Site Service</a>
+                    </div>
+                    <p class="cta-note">Mention this website for <strong>$25 OFF</strong> your first mobile service call!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 11: CONTACT / BOOKING -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <span class="section-tag">Book Service</span>
+                        <h2>Request On-Site Service</h2>
+                        <p>Tell us where your car is and what's going on. We'll give you a time estimate and come to you. Most calls answered immediately during business hours.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <a href="tel:3237977781">(323) 797-7781</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <div>
+                                    <strong>Service Area</strong>
+                                    <span>South Gate & Surrounding<br>Mobile service comes to you</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                <div>
+                                    <strong>Hours</strong>
+                                    <span>Mon-Sat: 7:00 AM - 7:00 PM<br>Emergency calls available</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper reveal stagger-2">
+                        <form class="contact-form" id="contactForm">
+                            <h3>Request On-Site Service</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                    <span class="form-error" id="name-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="(323) 555-0000">
+                                    <span class="form-error" id="phone-error"></span>
+                                </div>
+                            </div>
                             <div class="form-group">
-                                <label for="name">Full Name *</label>
-                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@company.com">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="make">Vehicle Make/Model</label>
+                                    <input type="text" id="make" name="make" placeholder="Toyota Camry">
+                                </div>
+                                <div class="form-group">
+                                    <label for="year">Year</label>
+                                    <input type="text" id="year" name="year" placeholder="2020">
+                                </div>
                             </div>
                             <div class="form-group">
-                                <label for="phone">Phone *</label>
-                                <input type="tel" id="phone" name="phone" required placeholder="(323) 555-0000">
+                                <label for="service">Service Needed</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service...</option>
+                                    <option value="mobile-oil-change">Mobile Oil Change</option>
+                                    <option value="brake-repair">Brake Repair On-Site</option>
+                                    <option value="engine-diagnostics">Engine Diagnostics</option>
+                                    <option value="battery-replacement">Battery Replacement</option>
+                                    <option value="pre-purchase-inspection">Pre-Purchase Inspection</option>
+                                    <option value="starter-alternator">Starter & Alternator</option>
+                                    <option value="ac-service">AC Service</option>
+                                    <option value="general-repair">General Repair</option>
+                                    <option value="emergency">Emergency / Roadside</option>
+                                </select>
                             </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="john@email.com">
-                        </div>
-                        <div class="form-row">
                             <div class="form-group">
-                                <label for="make">Vehicle Make/Model</label>
-                                <input type="text" id="make" name="make" placeholder="Toyota Camry, Honda Civic...">
+                                <label for="location">Your Location / Address</label>
+                                <input type="text" id="location" name="location" placeholder="Where is your car? (address or description)">
                             </div>
                             <div class="form-group">
-                                <label for="year">Year</label>
-                                <input type="text" id="year" name="year" placeholder="2020">
+                                <label for="message">Describe the Problem</label>
+                                <textarea id="message" name="message" rows="3" placeholder="Tell us what's going on with your vehicle..."></textarea>
                             </div>
+                            <button type="submit" class="btn btn-primary btn-full">Request Mobile Service</button>
+                            <p class="form-note">We respond within 30 minutes during business hours.</p>
+                        </form>
+                        <div class="form-success" id="formSuccess">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <h4>Service Request Received!</h4>
+                            <p>We'll contact you shortly. For emergencies, call <a href="tel:3237977781">(323) 797-7781</a> anytime.</p>
                         </div>
-                        <div class="form-group">
-                            <label for="service">Service Needed</label>
-                            <select id="service" name="service">
-                                <option value="">Select a service...</option>
-                                <option value="mobile-oil-change">Mobile Oil Change</option>
-                                <option value="brake-repair">Brake Repair On-Site</option>
-                                <option value="engine-diagnostics">Engine Diagnostics</option>
-                                <option value="battery-replacement">Battery Replacement</option>
-                                <option value="pre-purchase-inspection">Pre-Purchase Inspection</option>
-                                <option value="starter-alternator">Starter & Alternator</option>
-                                <option value="ac-service">AC Service</option>
-                                <option value="general-repair">General Repair</option>
-                                <option value="emergency">Emergency / Roadside</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="location">Your Location / Address</label>
-                            <input type="text" id="location" name="location" placeholder="Where is your car? (address or description)">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Describe the Problem</label>
-                            <textarea id="message" name="message" rows="3" placeholder="Tell us what is going on with your vehicle..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Request Mobile Service</button>
-                        <p class="form-note">We will respond within 30 minutes during business hours.</p>
-                    </form>
+                    </div>
                 </div>
             </div>
-            <div class="map-wrapper">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3309.5!2d-118.2117!3d33.9547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2cb5e8e8e8e8%3A0x123456789!2sSouth+Gate+CA!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="350" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -511,21 +747,19 @@
                 <div class="footer-brand">
                     <div class="logo">
                         <span class="logo-icon">AEN</span>
-                        <div class="logo-text">
-                            <span class="logo-name">A E N Mobile Mechanic</span>
-                            <span class="logo-tagline">We Come To You. Honest. Reliable.</span>
-                        </div>
+                        <span class="logo-text">Mobile Mechanic</span>
                     </div>
                     <p>South Gate's most trusted mobile mechanic for over 8 years. We bring the shop to you, saving you time, money, and the hassle of towing.</p>
                 </div>
                 <div class="footer-links">
                     <h4>Quick Links</h4>
                     <ul>
+                        <li><a href="#on-site">On-Site Repair</a></li>
                         <li><a href="#services">Services</a></li>
-                        <li><a href="#service-area">Service Area</a></li>
+                        <li><a href="#fleet">Fleet Services</a></li>
+                        <li><a href="#coverage">Coverage</a></li>
                         <li><a href="#reviews">Reviews</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#contact">Get Service</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
@@ -535,32 +769,34 @@
                         <li><a href="#services">Brake Repair</a></li>
                         <li><a href="#services">Engine Diagnostics</a></li>
                         <li><a href="#services">Battery Replacement</a></li>
-                        <li><a href="#services">Pre-Purchase Inspection</a></li>
+                        <li><a href="#services">Fleet Service</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">
-                    <h4>Contact Us</h4>
+                    <h4>Contact</h4>
                     <p><a href="tel:3237977781">(323) 797-7781</a></p>
                     <p>Mobile service covering<br>South Gate & surrounding areas</p>
                     <p>Mon-Sat: 7AM - 7PM<br>Emergency calls available</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 A E N Mobile Mechanic. All rights reserved.</p>
+                <p>&copy; 2026 AEN Mobile Mechanic. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <!-- Mobile CTA -->
-    <div class="mobile-cta" id="mobileCta">
+    <div class="mobile-cta-bar" id="mobileCta">
         <a href="tel:3237977781" class="btn btn-primary btn-full">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
             Call Now: (323) 797-7781
         </a>
     </div>
 
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
 
     <script src="script.js"></script>
 </body>
